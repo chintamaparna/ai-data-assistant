@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+sqlalchemy
+pandas
+openai
+langchain
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+chromadb
+python-multipart
+sqlglot==30.40.0
